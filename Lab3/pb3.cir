@@ -1,0 +1,13 @@
+Problema 3
+
+R1 1 0 20
+R2 0 3 10
+R3 5 4 20
+C 4 0 79.57u
+L 3 2 31.83m
+V1 1 2 AC 40 45
+V2 5 2 AC 80 45
+.AC lin 1 50 50
+
+.PRINT AC IM(R1) IP(R1) IM(R2) IP(R2)  IM(R3) IP(R3)  IM(C) IP(C)  IM(L) IP(L)
+.END

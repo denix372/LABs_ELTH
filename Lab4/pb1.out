@@ -1,0 +1,44 @@
+
+**** 05/15/25 09:28:51 *********** Evaluation PSpice (Nov 1999) **************
+
+ ex1 conditii initiale
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+V1 1 2 60v
+R1 1 0 400
+R2 0 3 800
+L2 3 2 0.2H
+.dc V1 60 60 1
+.print dc V(0,2), I(L2)
+.end
+
+**** 05/15/25 09:28:51 *********** Evaluation PSpice (Nov 1999) **************
+
+ ex1 conditii initiale
+
+
+ ****     DC TRANSFER CURVES               TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+  V1          V(0,2)      I(L2)       
+
+   6.000E+01   4.000E+01   5.000E-02
+
+
+
+
+          JOB CONCLUDED
+
+          TOTAL JOB TIME             .02
+

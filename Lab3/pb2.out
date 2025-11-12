@@ -1,0 +1,92 @@
+
+**** 04/10/25 09:08:55 *********** Evaluation PSpice (Nov 1999) **************
+
+ Problema2
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+R 4 0 10
+C 0 1 318.31u
+L1 1 2 63.66m
+L2 0 3 31.83m
+V1 2 3 AC 28.28 -90
+V2 4 3 AC 20 135
+
+.AC lin 1 50 50
+.PRINT AC IM(R) IP(R) IM(L1) IP(L1) IM(L2) IP(L2) IM(C) IP(C)
+.END
+
+**** 04/10/25 09:08:55 *********** Evaluation PSpice (Nov 1999) **************
+
+ Problema2
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(    1)    0.0000  (    2)    0.0000  (    3)    0.0000  (    4)    0.0000  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V1           0.000E+00
+    V2           0.000E+00
+
+    TOTAL POWER DISSIPATION   0.00E+00  WATTS
+
+
+**** 04/10/25 09:08:55 *********** Evaluation PSpice (Nov 1999) **************
+
+ Problema2
+
+
+ ****     AC ANALYSIS                      TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+  FREQ        IM(R)       IP(R)       IM(L1)      IP(L1)      IM(L2)      
+
+
+   5.000E+01   2.828E+00   9.000E+01   2.000E+00   4.500E+01   2.000E+00
+
+**** 04/10/25 09:08:55 *********** Evaluation PSpice (Nov 1999) **************
+
+ Problema2
+
+
+ ****     AC ANALYSIS                      TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+  FREQ        IP(L2)      IM(C)       IP(C)       
+
+
+   5.000E+01   1.350E+02   2.000E+00   4.500E+01
+
+
+          JOB CONCLUDED
+
+          TOTAL JOB TIME             .02
+

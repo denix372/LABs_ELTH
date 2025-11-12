@@ -1,0 +1,8 @@
+pb3 
+Vin 1 0 AC 1v pwl(0,0 0.2m,0 0.2001m,1 0.4m,1 0.4001m,0 1m,0) 
+R1 1 2 1
+C1 2 0 15uF
+.AC DEC 100 1Hz 100kHz
+.tran 0.01ms 1ms
+.probe
+.end

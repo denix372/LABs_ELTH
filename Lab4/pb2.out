@@ -1,0 +1,27 @@
+
+**** 05/15/25 09:34:23 *********** Evaluation PSpice (Nov 1999) **************
+
+ ex1 tranzitoriu
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+V1 1 2 60v
+R1 1 0 400
+R2 0 3 800
+L2 3 2 0.2H IC=0.05
+C3 0 2 2.5uF IC=40
+.tran 0.01ms 8ms uic
+.probe
+.end
+
+
+          JOB CONCLUDED
+
+          TOTAL JOB TIME             .02
+

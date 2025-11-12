@@ -1,0 +1,12 @@
+Problema2
+R 4 0 10
+C 0 1 318.31u
+L1 1 2 63.66m
+L2 0 3 31.83m
+V1 2 3 AC 28.28 -90
+V2 4 3 AC 20 135
+
+.AC lin 1 50 50
+.PRINT AC IM(R) IP(R) IM(L1) IP(L1) IM(L2) IP(L2) IM(C) IP(C)
+.END
+
